@@ -6,7 +6,7 @@
 
 ## Design inputs
 
-Lab 13 resource conflicts, Lab 14–15 forecasting and confidence checks, ML tendency ranking and QE boundary cases. These are design references. The public deliverable must run independently of private services and unpublished code.
+Lab 13 resource conflicts, Lab 14–15 forecasting and confidence checks, observed ban counts and QE boundary cases. These are design references. The public deliverable must run independently of private services and unpublished code.
 
 ## New capability and processing sequence
 
@@ -14,7 +14,7 @@ Build a player-role-to-champion graph from sourced pools. Apply series exclusion
 
 ## Decision rules and failure handling
 
-Never count a flex champion twice. Keep predictions separate from legal feasibility. If the sample is thin, show possible replies without probabilities. Exclude future games from the input.
+Never count a flex champion twice. Use only observed counts to break ties. Never infer probabilities. Exclude future games from the input.
 
 ## Interactive proof
 

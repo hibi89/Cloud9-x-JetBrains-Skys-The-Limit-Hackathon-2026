@@ -1,0 +1,6 @@
+<profile version="1.0">
+<option name="myName" value="LastFlex"/>
+<inspection_tool class="PyUnusedLocal" enabled="true" level="WARNING" enabled_by_default="true"/>
+<inspection_tool class="PyPep8Inspection" enabled="true" level="WEAK WARNING" enabled_by_default="true"/>
+<inspection_tool class="PyShadowingBuiltinsInspection" enabled="true" level="WARNING" enabled_by_default="true"/>
+</profile>

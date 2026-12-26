@@ -1,0 +1,242 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LAST FLEX · Draft lab</title><style>*{box-sizing:border-box}body{margin:0;background:#0b0e14;color:#f4f6fa;font:15px/1.5 "Segoe UI",Arial,sans-serif;--blue:#71cfff;--red:#ff8c63;--line:#2c3442;--muted:#a8b4c8}button,select,input,textarea{font:inherit;color:inherit;border:1px solid var(--line);padding:9px 14px;background:#171d28;border-radius:7px;cursor:pointer}button{font-weight:600}button:hover,select:hover{background:#263448;border-color:#6a839d}button:disabled{opacity:.5;cursor:auto}:focus-visible{outline:3px solid #ffac74;outline-offset:2px}header{background:#0e121a;border-bottom:1px solid var(--line)}.wrap{max-width:1260px;width:93%;margin:auto}.bar,.row,.tools,.pills,.tabs{display:flex;align-items:center;gap:12px}.bar{height:76px}.bar strong{display:flex;align-items:center;gap:9px;font:italic 900 25px Arial;letter-spacing:-1.4px}.bar span{margin-right:auto;border-left:1px solid #414856;padding-left:18px;margin-left:9px}.bar button:first-of-type{background:none;border:0}.edge{color:var(--blue)}.eyebrow,small,footer,.badge{font:600 12px/1.5 Consolas,monospace;letter-spacing:.09em;color:var(--muted);text-transform:uppercase}.row{justify-content:space-between;flex-wrap:wrap}.head{padding:30px 0 22px}h1,h2,h3,p{margin:0}h1{font-size:32px;letter-spacing:-1.3px}h2{font-size:21px;letter-spacing:-.5px}h3{font-size:17px}em{color:var(--blue);font-style:normal}.tools,.pills{gap:6px;flex-wrap:wrap}.tools button,.tools select{padding:8px 12px;font-size:14px}.tools .on,.on{border-color:#5088a9;background:#183348;color:#95daff}.layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:18px}.box{background:#121823;border:1px solid var(--line);border-radius:14px;overflow:hidden}.top,.bottom{padding:18px 24px}.top{border-bottom:1px solid var(--line)}.top select{padding:6px 10px;font-weight:700}.stage{display:grid;grid-template-columns:1fr 1fr;align-items:center;position:relative;min-height:280px;isolation:isolate;background:radial-gradient(ellipse at 78% 50%,#512b29,transparent 54%),linear-gradient(110deg,#121823,#211923)}.safe{background:radial-gradient(ellipse at 78% 50%,#143e62,transparent 60%),#101926}.stage:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(#99bbdf33 1px,transparent 1px) 0 0/16px 16px;mask-image:linear-gradient(90deg,transparent,#000)}.story{padding:25px 0 25px 26px}.story h2{font:normal clamp(36px,4vw,60px)/1.04 Impact,"Arial Narrow",sans-serif;letter-spacing:.005em;text-transform:uppercase;margin:14px 0}.story p{color:#d7dce7;font-size:16px;max-width:390px}.red,.badge{color:var(--red)}.safe .badge{color:var(--blue)}.stage svg{width:100%;max-height:295px}.bottom{border-top:1px solid var(--line)}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:20px}.tabs button{display:flex;justify-content:space-between;gap:4px;align-items:center;padding:10px 12px}.tabs .hot{border-color:#d57b59;background:#362421;color:#ffb495}.tabs small{font-size:11px}.lane{display:grid;grid-template-columns:98px 1fr;align-items:center;min-height:46px;border-top:1px solid #242d39}.lane b{font-size:14px}.lane span{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border:1px solid #374153;font-size:14px;border-radius:5px;margin:4px 5px 4px 0}.lane .lock{background:#1b344b;color:#a7dfff;border-color:#355e80}.lane .clash{color:#ffac86;background:#442a26;border-color:#8f523f}.lane .gone{color:#9da7b7;text-decoration:line-through;border-color:transparent}.note,p,footer{color:var(--muted)}.note{font-size:14px;margin-top:10px}.cta{background:var(--blue);color:#091c2a;border:0}.cta:hover{background:#a7e1ff}.rank{padding:22px}.rank p{font-size:14px;margin:6px 0 16px}.rank button.item{display:grid;grid-template-columns:84px 1fr 55px;align-items:center;gap:8px;width:100%;text-align:left;margin:5px 0;font-size:14px;padding:11px 9px;border:1px solid transparent;background:#1a212e}.rank button.item:hover{background:#263548}.rank button.chosen{border-color:var(--blue);color:#9ddfff;background:#182c40}.meter{height:7px;border-radius:3px;background:#38465b;overflow:hidden}.meter i{display:block;height:100%;background:var(--red)}.rank b{text-align:right;font-family:Consolas,monospace}.rank .cta{width:100%;margin:12px 0}.cut{border-top:1px solid var(--line);padding-top:18px;margin-top:20px}a{color:var(--blue)}.wide{margin-top:18px;padding:22px}.wide p{margin:7px 0 12px}.wide button{font-size:14px}footer{padding:28px 0 42px;text-transform:none;letter-spacing:0;font-weight:400}dialog{width:min(680px,95vw);max-height:90vh;padding:30px;border:1px solid #445068;border-radius:15px;background:#151c28;color:white}dialog::backdrop{background:#04070ccc}dialog h2{margin-right:40px}dialog p{margin:10px 0 18px}.close{position:absolute;right:16px;top:16px;font-size:22px;padding:2px 12px}input,textarea{width:100%;background:#0d131d;cursor:text;margin:4px 0 9px}label{display:block;color:#d4deef;font-size:14px}.pairs button{width:100%;display:flex;justify-content:space-between;margin-top:6px;text-align:left;gap:8px}.pairs button span{flex-shrink:0}.pills button{font-size:14px}.lineups{padding:10px;background:#0c131e;margin-top:7px}.status{color:#ffb89b}.lane,.item,.stage,.events,.tabs,.pairs{overflow-wrap:anywhere}
+@media(max-width:1040px){.layout{grid-template-columns:1fr}.events{grid-template-columns:repeat(5,1fr)}.rank button.item{grid-template-columns:100px 1fr 65px}.bar span{display:none}.bar strong{margin-right:auto}}
+@media(max-width:680px){.wrap{width:94%}.bar{gap:4px;height:62px}.bar button{font-size:13px;padding:7px}.bar strong{font-size:18px;gap:3px}.bar svg{width:24px}.head{padding:19px 0 14px}h1{font-size:25px}.tools button,.tools select{padding:8px;font-size:13px}.stage{grid-template-columns:1fr}.story{padding:20px 18px 0}.story h2{font-size:36px;margin:7px 0}.stage svg{height:193px}.top,.bottom,.rank,.wide,dialog{padding:15px}.tabs button{flex-direction:column;align-items:start;padding:7px;font-size:13px}.tabs small{font-size:10px}.lane{grid-template-columns:71px 1fr}.lane span{font-size:13px;padding:4px 6px}.events{grid-template-columns:repeat(3,1fr)}.top select{max-width:100%}.bar button:first-of-type{padding:4px}.rank button.item{grid-template-columns:84px 1fr 55px}}
+.rank button.item{grid-template-columns:minmax(68px,1fr) 40% auto}.meter{background:transparent;display:flex;gap:1px;height:14px;border-radius:1px;transform:skew(-9deg)}.meter i{flex:1;min-width:0}.meter .survive{background:#3e5067}.chosen .meter .survive{background:#467fa3}.meter:has(i:nth-child(44)){gap:0}.scan{display:grid;grid-template-columns:36% minmax(0,1fr);gap:6%;align-items:center;background:linear-gradient(116deg,#182232,#101620)}.scan h2{font-size:28px;margin-top:6px;letter-spacing:-1px}.selected{font-size:17px;color:white;font-weight:600;margin-top:20px}.scan .path{font:40px Impact,sans-serif;color:white;margin:5px 0}.path span{font:22px Arial;color:#748cac;vertical-align:middle}.path .red{color:#ff976e}.mapscroll{overflow:auto}.map{display:grid;grid-template-columns:minmax(104px,1.5fr) repeat(var(--cols),minmax(33px,1fr));gap:5px;align-items:center;text-align:center;font:14px Consolas,monospace}.map label{text-align:left;overflow-wrap:anywhere}.map b,.map span{color:#92a5c0}.map small{font-size:10px;text-align:left}.map button{padding:8px 0;color:#aadaff;background:#1e3a53;border:1px solid #2a4964}.map .fail{background:#522e28;color:#ffaf8b;border-color:#744238}.map .focus,.map button:hover{border-color:#fff;box-shadow:inset 0 0 0 1px white}.events{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.phase>small{display:block;margin:8px 0 10px}.phase div{display:flex;align-items:center;gap:10px;font-weight:600;padding:9px 10px;margin-top:5px;border-radius:4px;background:#162435;border-left:2px solid #69ceff}.phase b{color:var(--blue);font:600 12px Consolas;min-width:24px}.phase .enemy{border-color:var(--red);background:#2a2024}.enemy b{color:#ffae90}.phase .key{background:#1d3e56}.phase .enemy.key{background:#4b2a24}.phase .waiting{background:#111620;color:#8c9ab0;border-left:2px solid #364050;font:14px/22px Consolas}.phase span{overflow-wrap:anywhere}
+@media(max-width:850px){.scan{grid-template-columns:100%;gap:16px}.events{grid-template-columns:1fr 1fr;gap:10px}.map{gap:3px;grid-template-columns:90px repeat(var(--cols),minmax(32px,1fr))}.map label{font-size:12px}.phase div{padding:8px 5px;gap:4px;font-size:13px}.phase small{font-size:10px}.phase b{min-width:20px}.map small{font-size:9px}.scan .path{font-size:33px}}
+@media(max-width:460px){.map{grid-template-columns:78px repeat(var(--cols),minmax(29px,1fr))}.events{gap:7px}.phase>small{letter-spacing:0}.map label{letter-spacing:-.05em}}
+</style>
+<header><div class="wrap bar"><strong><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true"><path fill="#69ceff" d="M10 1h9L9 30H0zm13 0h14l-3 8H20zm-5 13h14l-3 8h-7l-3 8h-7z"/></svg>LAST FLEX</strong><span class="eyebrow">SOVIA　 /　 DRAFT LAB</span><button data-act="rules">Method</button><button data-act="edit" class="edge">Edit pools ↗</button></div></header>
+<main class="wrap"><div id="desk"></div>
+<footer>Independent coaching exercise · Synthetic data · No live game connection<br>LAST FLEX isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc. No endorsement by Cloud9 or JetBrains.</footer></main>
+<dialog><button class="close" data-act="close" aria-label="Close">×</button><div id="panel"></div></dialog>
+<noscript>Enable JavaScript to run the draft solver locally.</noscript><script>
+"use strict";
+const roles=['Top','Jungle','Mid','Bot','Support']
+const pool=[['Gnar','Poppy'],['Vi','Wukong','Sejuani','Xin Zhao'],['Orianna'],['Jinx'],['Poppy','Rell','Braum']]
+const history=[
+ ['Rumble','Jarvan IV','Ahri','Ashe','Braum','Renekton','Lee Sin','Syndra','Varus','Nautilus'],
+ ['Aatrox','Maokai','Azir','Ezreal','Leona','Camille','Graves','Akali','Sivir','Thresh'],
+ ['K’Sante','Wukong','Vex','Lucian','Nami','Ornn','Nocturne','Ryze','Kai’Sa','Alistar'],
+ ['Gnar','Sejuani','Zoe','Smolder','Lulu','Jax','Kindred','Sylas','Zeri','Milio']]
+const priorBans=['Jayce','Caitlyn','Karma','Yone','Draven','Kalista']
+const red=['Kennen','Viego','Xayah','Rakan','Viktor']
+const fixed=[...priorBans,...red,'Orianna','Jinx','Bard','Corki']
+const defaults={pools:pool,game:3,fearless:true,series:history,notes:[]}
+function assignments(pools,excluded=[],locks=[]){
+ const result=[]
+ function visit(i,line){
+ if(i===pools.length){if(locks.every(x=>line.includes(x)))result.push(line);return}
+ for(const x of new Set(pools[i]))if(!excluded.includes(x)&&!line.includes(x))visit(i+1,line.concat(x))
+ }
+ visit(0,[]);return result
+}
+function validate(s){
+ if(!Number.isInteger(s.game)||s.game<1||s.game>5||typeof s.fearless!=='boolean')throw Error('Choose game 1–5.')
+ if(!Array.isArray(s.pools)||s.pools.length!==5||!Array.isArray(s.series)||s.series.length!==4||!Array.isArray(s.notes)||s.notes.length>100)throw Error('Check pools, games and up to 100 notes.')
+ const names=new Map()
+ for(const [i,r] of [...s.pools,...s.series,...s.notes,[...fixed]].entries()){
+ if(!Array.isArray(r)||(i<5?!r.length||r.length>6:i<9?r.length!==10:i<9+s.notes.length?r.length!==3:false)||new Set(r).size!==r.length)throw Error('Use 1–6 unique names per role, 10 per game and 3 per note.')
+ for(const x of r){
+ if(typeof x!=='string'||!/^\p{L}[\p{L} .’'-]{0,24}$/u.test(x)||x.trim()!==x)throw Error('Check champion spelling. Use names only.')
+ const k=x.toLowerCase().replace(/[’' .-]/g,'')
+ if(names.has(k)&&names.get(k)!==x)throw Error('Use consistent spelling for '+names.get(k)+'.')
+ names.set(k,x)
+ }}
+ const used=s.fearless?s.series.slice(0,s.game-1).flat():[]
+ if(new Set([...fixed,...used]).size!==fixed.length+used.length)throw Error('A prior pick conflicts with another game or the fixed script.')
+ return used
+}
+function setup(s=defaults){
+ const used=validate(s), unavailable=[...fixed,...used]
+ const picks=[...new Set(s.pools.flat())].filter(x=>!unavailable.includes(x))
+ if(picks.length>14||picks.length<3)throw Error('Keep 3–14 active targets besides fixed picks for this drill.')
+ const base=assignments(s.pools,unavailable.filter(x=>!['Orianna','Jinx'].includes(x)),['Orianna','Jinx'])
+ if(!base.length)throw Error('No starting lineup. Include Orianna and Jinx and check earlier games.')
+ return {used,picks,base}
+}
+function solve(s=defaults){
+ const {used,picks,base}=setup(s)
+ const options=picks.filter(p=>base.some(l=>l.includes(p))).map(pick=>{
+ const locks=['Orianna','Jinx',pick], start=base.filter(l=>l.includes(pick))
+ const targets=picks.filter(x=>x!==pick),rows=[]
+ for(const a of targets){
+ const first=start.filter(l=>!l.includes(a))
+ for(const b of targets)if(b!==a){
+ const lines=first.filter(l=>!l.includes(b))
+ const seen=s.notes.filter(n=>n[0]===pick&&n[1]===a&&n[2]===b).length
+ rows.push({bans:[a,b],lines,seen,first:first.length,broken:!first.length?1:!lines.length?2:0})
+ }}
+ rows.sort((a,b)=>a.lines.length-b.lines.length||b.seen-a.seen||a.broken-b.broken)
+ const bad=rows.filter(r=>!r.lines.length).length
+ return {pick,locks,start,rows,bad,min:bad?Math.min(...rows.filter(r=>r.broken).map(r=>r.broken)):null}
+ })
+ return {used,picks,base,options:options.sort((a,b)=>a.bad-b.bad||b.rows[0].lines.length-a.rows[0].lines.length||b.start.length-a.start.length)}
+}
+function replay(s,o,r,step=2){
+ const bans=r.bans.slice(0,step)
+ const blocked=[...fixed,...(s.fearless?s.series.slice(0,s.game-1).flat():[]),...bans].filter(x=>!o.locks.includes(x))
+ const left=s.pools.map(p=>p.filter(x=>!blocked.includes(x)))
+ const lines=o.start.filter(l=>!bans.some(x=>l.includes(x)))
+ let conflict
+ for(let m=1;m<32;m++){
+ const ids=roles.map((_,i)=>i).filter(i=>m>>i&1), names=[...new Set(ids.flatMap(i=>left[i]))]
+ if(names.length<ids.length&&(!conflict||ids.length<conflict.ids.length))conflict={ids,names}
+ }
+ return {left,lines,conflict}
+}
+function sequence(o,r,line){
+ return [...priorBans.map((x,i)=>[i%2?'R':'B','Ban',x]),['B','B1','Orianna'],['R','R1',red[0]],['R','R2',red[1]],['B','B2','Jinx'],['B','B3',o.pick],['R','R3',red[2]],['R','Ban',r.bans[0]],['B','Ban','Bard'],['R','Ban',r.bans[1]],['B','Ban','Corki'],['R','R4',red[3]],...(line?[...line.filter(x=>!o.locks.includes(x)).map((x,i)=>['B','B'+(i+4),x]),['R','R5',red[4]]]:[])]
+}
+
+const $=x=>document.querySelector(x), dialog=$('dialog')
+let s=structuredClone(defaults), model=solve(s), pick='Vi', pair=['Gnar','Rell'], step=2, idx=0
+const selected=()=>model.options.find(x=>x.pick===pick)
+const branch=o=>o.rows.find(x=>x.bans.join()===pair.join())
+const action=(a,t,cls='')=>'<button class="'+cls+'" data-act="'+a+'">'+t+'</button>'
+function art(count){
+ const color=count?'#73ceff':'#ff8e62'
+
+ return `<svg viewBox="0 0 380 290" role="img" aria-label="${count} valid lineups"><g fill="none" stroke="${color}">
+ ${Array.from({length:27},(_,i)=>`<rect x="${95-i*1.3}" y="${50-i*1.3}" width="${190+i*2.6}" height="${190+i*2.6}" rx="${24+i*2}" opacity="${.42-i*.013}" transform="rotate(${45+i*2.7} 190 145)"/>`).join('')}
+ <path d="M20 145h62m216 0h62M190 12v31m0 204v31" stroke-dasharray="3 5"/>
+ <circle cx="190" cy="145" r="92" fill="#0c111c" stroke-opacity=".6"/><circle cx="190" cy="145" r="86" stroke-width="4" stroke-dasharray="1 8" opacity=".55"/>
+ <path d="M100 128v34m180-34v34" stroke-width="5"/></g>
+ <g text-anchor="middle" font-family="Consolas,monospace" fill="${color}" font-size="12" letter-spacing="2"><text x="190" y="99">VALID FIVES</text>
+ <text x="190" y="173" fill="white" font-family="Impact, sans-serif" font-size="${count>99?54:78}">${count}</text><text x="190" y="202">LINEUPS</text></g></svg>`
+}
+function refresh(next=s){
+ const result=solve(next)
+ s=next;model=result
+ const o=selected()||model.options[0]
+ pick=o.pick
+ pair=(branch(o)||o.rows[0]).bans
+ idx=0;render()
+}
+function counter(o){
+ for(const alt of model.options){
+  if(!pair.includes(alt.pick))continue
+  const bans=pair.map(x=>x===alt.pick?o.pick:x)
+  const reply=alt.rows.find(r=>r.bans.join()===bans.join())
+  if(reply?.lines.length)return {alt,bans,n:reply.lines.length}
+ }
+}
+function render(){
+ const o=selected(),r=branch(o),{lines,left,conflict:c}=replay(s,o,r,step),line=lines[idx]||lines[0]
+ const name=c?.ids.map(i=>roles[i]).join(' + ')
+ const fixed=!!lines.length
+ const rescue=model.options.filter(x=>branch(x)?.lines.length).sort((a,b)=>a.bad-b.bad)
+ const best=rescue[0], swap=counter(o)
+
+ const chips=(p,i)=>p.map(x=>{
+ const gone=!left[i].includes(x),locked=o.locks.includes(x),shared=c?.ids.includes(i)&&!gone
+ return '<span class="'+(gone?'gone':shared?'clash':locked?'lock':'')+'" title="'+(gone?model.used.includes(x)?'Earlier game':r.bans.slice(0,step).includes(x)?'Opponent ban':'Fixed script':locked?'Secured':shared?'Bottleneck':'In pool')+'">'+(locked?'◆ ':'')+x+'</span>'
+ }).join('')
+ const title=fixed?'Five roles covered':c?.names.length===1&&c.ids.length===2?'One pick.<br>Two roles.':c?'Pool exhausted':'Lock conflict'
+ const desc=fixed?'One valid assignment in role order. '+line.join(' / ')+'.':c?name+' '+(c.names.length?'need '+c.ids.length+' distinct picks. Only '+c.names.join(', ')+' remain'+(c.names.length===1?'s':'')+'.':'has no remaining option.'):'The available roles cannot fit all three secured picks.'
+ $('#desk').innerHTML=`<div class="row head"><div><small><em>BLUE SIDE</em>　/　PRE-MATCH REHEARSAL</small><h1>Who gets the third pick?</h1></div>
+ <div class="tools"><select aria-label="Series game" id="game">${[1,2,3,4,5].map(g=>'<option '+(s.game===g?'selected':'')+' value="'+g+'">Game '+g+'</option>').join('')}</select>
+ ${action('mode',s.fearless?'Fearless on':'Fearless off',s.fearless?'on':'')}${action('history',model.used.length+' out ↗')}${action('reset','Reset')}</div></div>
+ <div class="layout"><div class="box"><div class="top row"><div class="tools"><small>B1</small> Orianna　<small>B2</small> Jinx</div><div class="tools"><small><em>B3</em></small><select id="pick" aria-label="Third blue pick">${model.options.map(x=>'<option '+(x===o?'selected':'')+'>'+x.pick+'</option>').join('')}</select>${action('replies','Red bans ↗')}</div></div>
+ <div class="stage ${fixed?'safe':''}"><div class="story"><div class="badge">${fixed?'DRAFT VIABLE':'NO VALID FIVE'}　 /　${step} OF 2 BANS</div><h2>${title}</h2><p>${desc}</p></div>${art(lines.length)}</div>
+ <div class="bottom"><div class="tabs">${['B3 locked','Red ban 4','Red ban 5'].map((x,i)=>action('step'+i,'<small>'+x+'</small>'+(i?r.bans[i-1]:o.pick),i===step?fixed?'on':'hot':'')).join('')}</div>
+ ${s.pools.map((p,i)=>'<div class="lane"><b class="'+(c?.ids.includes(i)?'red':'')+'">'+roles[i]+'</b><div>'+chips(p,i)+'</div></div>').join('')}
+ <div class="row note"><span>◆ Secured　 /　 Crossed out = unavailable</span>${lines.length>1?action('next','Lineup '+(idx+1)+' of '+lines.length+' →'):''}</div></div></div>
+ <aside class="box rank"><div class="row"><h2>Pick exposure</h2><small> B3 </small></div><p>Orange ticks mark broken replies. Fewer is better.</p>
+ ${model.options.map(x=>action('pick'+model.options.indexOf(x),'<span>'+x.pick+'</span><span class="meter">'+x.rows.map(z=>'<i class="'+(z.lines.length?'survive':'loss')+'"></i>').join('')+'</span><b>'+x.bad+'/'+x.rows.length+'</b>','item '+(x===o?'chosen':''))).join('')}
+ <div class="cut"><small><em>${!r.lines.length&&!best?'SWAP THE BAN TARGET':'REPLAY THE SAME BANS'}</em></small>
+ ${!r.lines.length&&best?`<h2>Try ${best.pick} at B3</h2><p>${r.bans.join(' → ')} still leaves ${branch(best).lines.length} valid lineup${branch(best).lines.length===1?'':'s'}. Across all pairs, ${best.bad} still break this pick.</p>${action('try'+model.options.indexOf(best),'Rewind & lock '+best.pick+' →','cta')}`:r.lines.length?`<h3>Survives both bans</h3><p>Inspect another reply to test the limits of this pick.</p>${action('replies','Explore all replies →','cta')}`:swap?`<h3>Secure ${swap.alt.pick} instead</h3><p>Red can no longer ban ${swap.alt.pick}. Test ${swap.bans.join(' → ')} instead. That leaves ${swap.n} lineup${swap.n===1?'':'s'}. Other replies can still break it.</p>${action('swap','Rewind & lock '+swap.alt.pick+' →','cta')}`:'<p>No direct rescue. Expand the pool or try different bans.</p>' }
+ <p>Fastest collapse · ${o.min?o.min+' ban'+(o.min===1?'':'s'):'none in two'}<br>Scenario counts, not win odds.</p></div></aside></div>
+ <div class="box wide scan"><div><small><em>REPLY MAP　/　${o.rows.length} SCENARIOS</em></small><h2>Where does it break?</h2><p>Read ban 4 down the left, then ban 5 across the top. Select a cell to replay both bans.</p><div class="selected">${r.bans.join('　→　')}</div><p class="path">${o.start.length} <span>→</span> ${r.first} <span>→</span> <em class="${r.lines.length?'':'red'}">${r.lines.length}</em></p><small>Lineups · start / first ban / both</small></div>${matrix(o,r)}</div>
+ <div class="box wide"><div class="row"><h2>Draft script</h2>${action('copy','Copy coach note')}</div>
+ <p>Fixed red picks and blue bans. ${step<2?'Select Red ban 5 for the full sequence.':!fixed?'Blue cannot field five. The draft stops before B4.':'All ten picks and ten bans shown.'}</p>
+ <div class="events">${script(o,r,line)}</div><div id="msg" role="status"></div></div>`
+}
+
+function modal(html){
+ $('#panel').innerHTML=html
+ if(!dialog.open)dialog.showModal()
+ dialog.scrollTop=0
+}
+function edit(){
+ const input=(k,t,v)=>'<label>'+t+'<input id="'+k+'" value="'+v.join(', ')+'"></label>'
+ modal(`<h2>Coach's notebook</h2><p>Local session only. Enter 1–6 champions per role, separated by commas. Keep Orianna and Jinx in the pools. The script fixes every other pick except B3, B4 and B5. Names are labels, not patch-validated.</p>
+ ${s.pools.map((v,i)=>input('p'+i,roles[i],v)).join('')}
+ <details><summary>Series history · ten picks per game</summary>${s.series.map((v,i)=>input('h'+i,'Game '+(i+1),v)).join('')}</details>
+ <label>Prior scrims · one B3, red ban 4, red ban 5 per row<textarea rows="3" id="notes" placeholder="Vi, Gnar, Rell">${s.notes.map(n=>n.join(', ')).join('\n')}</textarea></label>
+ <p>Use only earlier observations from this scenario. Exact counts break ties and never change feasibility. Clear notes if the context changes.</p><div role="alert" class="status"></div>${action('apply','Apply & recalculate','cta')}`)
+}
+function list(){
+ const o=selected()
+ modal('<h2>Red replies to '+o.pick+'</h2><p>All ordered pairs in the active target pool. Sorted by surviving lineups, then prior observations. Blue bans Bard between the two red bans.</p><div class="pairs">'+o.rows.map((x,i)=>action('row'+i,x.bans.join(' → ')+'<span class="'+(x.lines.length?'edge':'red')+'">'+(x.seen?x.seen+' seen · ':'')+x.lines.length+' left</span>')).join('')+'</div>')
+}
+function rules(){
+ modal(`<h2>Why the last flex matters</h2><p>This is a scripted blue-side coaching exercise. All pools and previous games are invented. Try Game 3, Vi, then Gnar → Rell. Top and Support both need Poppy. One champion can fill only one role.</p>
+ <h3>Change one decision</h3><p>Rewind changes B3 and keeps the same two bans whenever possible. If you secure a ban target, choose another pair from Red bans. The list defaults to a worst case when a reply becomes unavailable.</p>
+ <h3>What is counted?</h3><p>Each distinct five-role assignment must contain all three blue locks. The solver filters earlier picks on both sides in Fearless. It enumerates ordered pairs from the remaining active pool, excluding every scripted pick and ban. This does not model all possible red picks, off-pool bans or opponent adaptation.</p>
+ <p>Rank by fewer failed pairs, then more lineups in the worst reply, then more initial assignments. Rewind only compares picks against the same pair. No estimated probabilities. No match telemetry.</p>`)
+}
+function change(next){
+ try{refresh(next);dialog.close()}catch(e){
+ if(dialog.open&&$('.status'))$('.status').textContent=e.message
+ else{render();modal('<h2>Check this scenario</h2><p id="err"></p>'+action('edit','Edit pools'));$('#err').textContent=e.message}
+ }}
+document.addEventListener('change',e=>{
+ if(e.target.id==='game')change({...s,game:Number(e.target.value),notes:[]})
+ if(e.target.id==='pick'){pick=e.target.value;step=2;refresh()}
+})
+document.addEventListener('click',async e=>{
+ const a=e.target.closest('button')?.dataset.act
+ if(!a)return
+ const o=selected(),r=branch(o)
+ if(a==='close')return dialog.close()
+ if(a==='rules')return rules()
+ if(a==='edit')return edit()
+ if(a==='replies')return list()
+ if(a==='history')return modal('<h2>Earlier picks · both teams</h2><p>'+(s.fearless?'Each prior pick leaves the pool. Earlier bans do not carry over.':'Fearless off. All earlier picks are reusable.')+'</p>'+s.series.slice(0,s.game-1).map((v,i)=>'<h3>Game '+(i+1)+'</h3><p>'+v.join(' · ')+'</p>').join('')+(s.game===1?'<p>No prior games.</p>':'')+action('edit','Edit notebook'))
+ if(a==='apply'){
+ const split=x=>x.split(',').map(z=>z.trim()),get=id=>split($('#'+id).value)
+ return change({...s,pools:roles.map((_,i)=>get('p'+i)),series:s.series.map((_,i)=>get('h'+i)),notes:$('#notes').value.split(/\r?\n/).filter(x=>x.trim()).map(split)})
+ }
+ if(a==='mode')return change({...s,fearless:!s.fearless,notes:[]})
+ if(a==='reset')return modal('<h2>Restore the sample?</h2><p>Replaces the current local pools, games and notes.</p>'+action('restore','Restore Game 3','cta'))
+ if(a==='restore'){pick='Vi';pair=['Gnar','Rell'];step=2;return change(structuredClone(defaults))}
+ if(a==='copy'){
+ const note=['LAST FLEX · G'+s.game+' · Fearless '+(s.fearless?'on':'off'),'B3 '+pick+' · '+r.bans.join(' → '),r.lines.length+' final lineups · '+o.bad+'/'+o.rows.length+' broken pairs',r.lines[0]?.join(' / ')||'No valid five','Scripted drill, not win odds.'].join('\n')
+ try{await navigator.clipboard.writeText(note);$('#msg').textContent='Final branch copied.'}catch{modal('<h2>Copy manually</h2><textarea rows="6" readonly>'+note+'</textarea>')}
+ return
+ }
+ const previous=idx
+ idx=0
+ if(a.startsWith('row')){pair=o.rows[Number(a.slice(3))].bans;step=2;dialog.close()}
+ if(a.startsWith('step'))step=Number(a.slice(4))
+ if(a.startsWith('try')||a.startsWith('pick')){pick=model.options[Number(a.replace(/\D/g,''))].pick;step=2;refresh();$('.top').scrollIntoView({block:'nearest'});return}
+ if(a==='swap'){const alt=counter(o);pick=alt.alt.pick;pair=alt.bans;step=2;refresh();$('.top').scrollIntoView({block:'nearest'});return}
+ if(a.startsWith('cell')){pair=o.rows[Number(a.slice(4))].bans;step=2;render();$('.top').scrollIntoView({block:'start'});return}
+ if(a==='next')idx=(previous+1)%replay(s,o,r,step).lines.length
+ render()
+})
+render()
+function matrix(o,r){
+ const targets=model.picks.filter(x=>x!==o.pick)
+ const heads=targets.map((x,i)=>'<b title="'+x+'">'+(i+1)+'</b>').join('')
+ return `<div class="mapscroll"><div class="map" style="--cols:${targets.length}"><small>4th ↓ / 5th →</small>${heads}
+ ${targets.map((x,i)=>'<label>'+(i+1)+'　'+x+'</label>'+targets.map(y=>{
+ if(y===x)return '<span>—</span>'
+ const j=o.rows.findIndex(z=>z.bans[0]===x&&z.bans[1]===y), z=o.rows[j]
+ return '<button aria-label="'+x+' then '+y+', '+z.lines.length+' lineups" title="'+x+' → '+y+'" class="'+(z.lines.length?'ok':'fail')+(z===r?' focus':'')+'" data-act="cell'+j+'">'+z.lines.length+'</button>'
+ }).join('')).join('')}</div></div>`
+}
+function script(o,r,line){
+ const seq=sequence(o,r,line).slice(0,[12,14,20][step])
+ return ['Opening bans','First picks','Pressure bans','Closing picks'].map((title,i)=>{
+ const a=[0,6,12,16][i],b=[6,12,16,20][i]
+ return '<section class="phase"><small>0'+(i+1)+'　'+title+'</small>'+Array.from({length:b-a},(_,k)=>{
+ const n=k+a,entry=seq[n]
+ if(!entry)return '<div class="waiting">'+String(n+1).padStart(2,'0')+'　'+(step===2?'Blocked':'Pending')+'</div>'
+ const [team,t,x]=entry
+ return '<div class="'+(team==='R'?'enemy ':'')+(t==='Ban'?'ban ':'')+([10,12,14].includes(n)?'key':'')+'"><small>'+String(n+1).padStart(2,'0')+'</small><b>'+(t==='Ban'?team+' ×':t)+'</b><span>'+x+'</span></div>'
+ }).join('')+'</section>'
+ }).join('')
+}
+
+</script></html>

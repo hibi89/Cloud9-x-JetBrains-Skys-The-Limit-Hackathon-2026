@@ -1,0 +1,25 @@
+PyCharm 2025.2.6.5, build PC-252.28539.186 Formatter
+Formatting oracle.py...OK
+Formatting browser_test.py...OK
+Formatting build.py...OK
+3 file(s) scanned.
+3 file(s) formatted.
+
+Sanitized excerpts from development runs, not a certification of the final build.
+PyCharm Community CLI, Windows. Replace IDE_BIN with your PyCharm bin directory.
+IDE_BIN/format.bat -s style.xml oracle.py browser_test.py build.py
+IDE_BIN/inspect.bat . inspections.xml <external-report-directory> -v2
+
+The inspection covered an intermediate snapshot. The Python SDK stub helper was interrupted after local dependency errors. The project scan finished. It flagged spelling (including champion names) and the original README table, which has since been replaced. Use executable tests for correctness.
+
+Analyzing code in …\DESIGN.ko.md
+Analyzing code in …\README.md
+Analyzing code in …\app.mjs
+Analyzing code in …\draft.mjs
+Analyzing code in …\test.mjs
+Analyzing code in …\DESIGN.md
+Analyzing code in …\inspections.xml
+Analyzing code in …\oracle.py
+Analyzing code in …\style.css
+Analyzing code in …\index.html
+Done.
